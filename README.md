@@ -17,7 +17,7 @@ minimum declared version, not a promise that every later phone/bike combination 
 
 - Battery percentage and a ten-segment battery indicator.
 - Bike-reported speed in km/h, plus estimated trip distance with reset.
-- Live ten-segment **POWER (PO)** bar below KM/H, retaining the bike's raw PO number.
+- Live ten-segment **POWER (PO)** bar.
 - Estimated remaining range, starting from a **50 km full-charge assumption** and learning from valid riding data.
 - Built-in headlight on/off and **N / 1 / 2 / S** motor-assistance selection.
 - Bluetooth search, save/select, rename and delete; remembered bike selection.
@@ -28,11 +28,11 @@ minimum declared version, not a promise that every later phone/bike combination 
 ## Install and connect
 
 1. Download the `.apk` above to your Android phone and open it.
-2. If requested, allow that browser or Files app to install unknown apps, then install TSINOVA Ride.
+2. If requested, allow that browser or Files app to install unknown apps as well as get checked by Google Play Protect, then install TSINOVA Ride.
 3. Enable Bluetooth and grant Nearby Devices/Bluetooth permission. Android 8–11 also requires location permission for BLE discovery.
 4. Switch on the bike and disconnect other controller apps/phones.
-5. Open **Bluetooth within the Tsinova app → Click Bluetooth on the top right corner and Search nearby Bluetooth devices**, choose your bike, then **Save & connect**. You'll encounter a long list of Bluetooth devices around you. My bike, a Tsinova TS01 had a Bluetooth name that started with TS01xxxxxxxxxxx 
-6. Wait for the app to confirm connection. Test controls while stationary before riding.
+5. Open **Bluetooth within the Tsinova app → Click Bluetooth on the top right corner and Search nearby Bluetooth devices in the Bluetooth Menu**, choose your bike, then **Save & connect**. You'll encounter a long list of Bluetooth devices around you. My bike, a Tsinova TS01 had a Bluetooth name that started with TS01xxxxxxxxxxx 
+6. Wait for the app to confirm connection. Test Light and Assistance controls while stationary before riding.
 7. Use **↻** beside Bluetooth to change orientation.
 
 Already using TSINOVA Ride? **Install over it without uninstalling** to retain your saved bikes, trip
