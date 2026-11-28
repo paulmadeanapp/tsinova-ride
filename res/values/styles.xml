@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Match the surrounding window to the dashboard; retain the original parent theme. -->
+    <style name="TsinovaTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#091116</item>
+        <item name="android:colorBackground">#091116</item>
+        <item name="android:statusBarColor">#091116</item>
+        <item name="android:navigationBarColor">#091116</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
