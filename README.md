@@ -31,8 +31,8 @@ minimum declared version, not a promise that every later phone/bike combination 
 2. If requested, allow that browser or Files app to install unknown apps, then install TSINOVA Ride.
 3. Enable Bluetooth and grant Nearby Devices/Bluetooth permission. Android 8–11 also requires location permission for BLE discovery.
 4. Switch on the bike and disconnect other controller apps/phones.
-5. Open **Bluetooth → Search nearby Bluetooth devices**, choose your bike, then **Save & connect**.
-6. Wait for live readings. Test controls while stationary before riding.
+5. Open **Bluetooth within the Tsinova app → Click Bluetooth on the top right corner and Search nearby Bluetooth devices**, choose your bike, then **Save & connect**. You'll encounter a long list of Bluetooth devices around you. My bike, a Tsinova TS01 had a Bluetooth name that started with TS01xxxxxxxxxxx 
+6. Wait for the app to confirm connection. Test controls while stationary before riding.
 7. Use **↻** beside Bluetooth to change orientation.
 
 Already using TSINOVA Ride? **Install over it without uninstalling** to retain your saved bikes, trip
